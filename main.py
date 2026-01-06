@@ -70,6 +70,9 @@ def train_one_epoch(dataloader, model, optimizer, epoch):
     loss_meter = utils.AverageMeter()
     for step, data in enumerate(dataloader):
         # forward
+# แก้จาก data = data.cuda() เป็น:
+        if isinstance(data, list):
+            data = data[0]
         data = data.cuda()
         ret = model(data)
         loss = ret["loss"]

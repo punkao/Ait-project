@@ -1,4 +1,21 @@
-_fastflow_experiment_checkpoints
-.idea
-__pycache__
-venv
+# ไฟล์ที่ไม่เอาขึ้น GitHub
+__pycache__/
+*.pyc
+
+# โฟลเดอร์ Environment (ใหญ่มาก ห้ามเอาขึ้น)
+venv/
+env/
+
+# ข้อมูลรูปภาพ (Dataset ใหญ่เกินไป ให้เก็บไว้ในเครื่องพอ)
+archive/
+Test data/
+MyCustomData/
+
+# ไฟล์โมเดลที่เทรนเสร็จแล้ว (ไฟล์ใหญ่)
+_fastflow_experiment_checkpoints/
+my_checkpoints/
+*.pt
+*.pth
+
+# ไฟล์ Config ของ VS Code
+.vscode/

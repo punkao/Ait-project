@@ -16,6 +16,7 @@ MVTEC_CATEGORIES = [
     "transistor",
     "wood",
     "zipper",
+    "Crop_image"
 ]
 
 BACKBONE_DEIT = "deit_base_distilled_patch16_384"
